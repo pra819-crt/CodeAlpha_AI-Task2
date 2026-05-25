@@ -1,0 +1,6 @@
+{
+  "name": "FAQ Chatbot",
+  "description": "An interactive FAQ Chatbot featuring a custom client-side NLP pipeline (tokenization, stop-word removal, and TF-IDF Cosine Similarity) paired with a server-side Gemini semantic fallback for questions outside the knowledge base.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
